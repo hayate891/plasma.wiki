@@ -4,13 +4,14 @@ The analyzer can detect simple jump-tables (only for x86 actually). If a jmp REG
 
 Then the number of entries is guessed by scanning the table :
 
-    * all entries should contains an address
-    * the scan is done until an entry is not an address, or an xref is found, or the scan is in an other section
+* all entries should contains an address
+* the scan is done until an entry is not an address, or an xref is found, or the scan is in an other section
 
 Here is an example : 
-`$ plasma tests/analyzer/switch.bin -i
+> $ plasma tests/analyzer/switch.bin -i
 >> x main`
-`function main (.text) {
+> 
+function main (.text) {
                        
     frame_size = 24    
     int        var_c     = -0xc
