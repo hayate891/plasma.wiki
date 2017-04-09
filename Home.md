@@ -1,7 +1,7 @@
 Welcome to the PLASMA disassembler wiki! 
 
 # Help
-* About jumptables
+* [About jumptables](https://github.com/hayate891/plasma/wiki/jumptable)About jumptables
 * Read a MIPS binary
 * Differences between commands dump, x and v
 * The noreturn flag
