@@ -21,7 +21,8 @@ Welcome to the PLASMA disassembler wiki!
 Stack :
 * stack variables for MIPS64
 * canary detection
-* set type on variables  
+* set type on variables 
+
 Analyzer :
 * unicode strings
 * function detection : actually it checks first if the prolog is known, otherwise nothing is done. But if the function is in a code section we should force to analyze the function.
