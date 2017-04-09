@@ -21,7 +21,7 @@ Welcome to the PLASMA disassembler wiki!
 Stack :
 * stack variables for MIPS64
 * canary detection
-* set type on variables 
+* set type on variables  
 Analyzer :
 * unicode strings
 * function detection : actually it checks first if the prolog is known, otherwise nothing is done. But if the function is in a code section we should force to analyze the function.
@@ -29,19 +29,19 @@ Analyzer :
 * mips: auto detect the value of gp
 * detect syscalls during the analysis, not at the decompilation
 * jump-tables for MIPS/ARM
-* detect exceptions (try/catch) 
+* detect exceptions (try/catch)  
 Visual :
 * unsensitive case search
 * better printing of PE imports
 * reload automatically if the analyzer has modified the content in visual
 * binary search history
-* console in the visual ? 
+* console in the visual ?  
 Elf : 
-* import symbols from so : CLE does, but I've not copied this part 
+* import symbols from so : CLE does, but I've not copied this part  
 Memory map :
 * cleanup
 * communicate with analyzer/visual -> cursors on the map
-* zoom 
+* zoom  
 Features : 
 * visual popup to modify : flags (noreturn #47)
 * multi-lines comments
