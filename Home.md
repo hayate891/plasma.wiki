@@ -1,16 +1,16 @@
 Welcome to the PLASMA disassembler wiki! 
 
 # Help
-* [About jumptables](https://github.com/hayate891/plasma/wiki/jumptable)About jumptables
-* Read a MIPS binary
-* Differences between commands dump, x and v
-* The noreturn flag
+* [About jumptables](https://github.com/hayate891/plasma/wiki/jumptable)
+* [Read a MIPS binary](https://github.com/hayate891/plasma/wiki/mips)
+* [Differences between commands dump, x and v](https://github.com/hayate891/plasma/wiki/cmd_dump_x_v)
+* [The noreturn flag](https://github.com/hayate891/plasma/wiki/noreturn)
 * Calling conventions TODO
 
 # Hacks
-* Use the Python API
-* Source code structure
-* Add a support for a new architecture
+* [Use the Python API](https://github.com/hayate891/plasma/wiki/api)
+* [Source code structure](https://github.com/hayate891/plasma/wiki/src_code_structure)
+* [Add a support for a new architecture](https://github.com/hayate891/plasma/wiki/new_architecture)
 
 # FIXME
 * make plasma pip-installable issue #60
